@@ -1,0 +1,7 @@
+Algorithm Steps:
+- Step 1: Receive path instructions from gateway.
+- Step 2: Initialize vehicle position as start node.
+- Step 3: Follow path step by step (node by node).
+- Step 4: If obstacle detected → request new path from control-room.
+- Step 5: Update vehicle position in real-time.
+- Step 6: Confirm arrival at target node
