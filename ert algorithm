@@ -1,0 +1,13 @@
+Algorithm VehicleERT
+Step 1: Receive path instructions from Gateway.
+Step 2: Initialize vehicle_position = start_node.
+Step 3: For each step in path:
+    - Move vehicle to next_node.
+    - Update vehicle_position.
+Step 4: If obstacle detected:
+    - Pause movement.
+    - Request new path from ControlRoom.
+Step 5: If path updated:
+    - Resume movement with new path.
+Step 6: Confirm arrival at target_node.
+Step 7: Send completion status to ControlRoom.
